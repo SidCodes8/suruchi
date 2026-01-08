@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import api from '@/lib/api';
+import { getImageUrl } from '@/lib/utils';
 import toast from 'react-hot-toast';
 import { Plus, Trash, X } from 'lucide-react';
 
@@ -74,7 +75,7 @@ export default function CategoriesPage() {
                 {categories.map((category) => (
                     <div key={category._id} className="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
                          {category.image && (
-                            <img src={`${process.env.NEXT_PUBLIC_API_URL}${category.image}`} alt={category.name} className="h-48 w-full object-cover" />
+                            <img src={getImageUrl(category.image)} alt={category.name} className="h-48 w-full object-cover" />
                         )}
                         <div className="p-4 flex-1">
                             <h3 className="text-xl font-bold text-gray-800">{category.name}</h3>

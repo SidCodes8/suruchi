@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import api from '@/lib/api';
+import { getImageUrl } from '@/lib/utils';
 import { useCart } from '@/lib/cartContext';
 import { ShoppingBag, MessageCircle, Truck, Info } from 'lucide-react';
 import toast from 'react-hot-toast';
@@ -47,7 +48,7 @@ export default function ProductDetailsPage({ params }: { params: { id: string } 
                 {/* Image Section */}
                 <div className="rounded-lg overflow-hidden bg-gray-100 shadow-lg">
                     <img
-                        src={`${process.env.NEXT_PUBLIC_API_URL}${product.image}`}
+                        src={getImageUrl(product.image)}
                         alt={product.name}
                         className="w-full h-full object-cover"
                     />

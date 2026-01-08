@@ -18,9 +18,26 @@ router.get('/', async (req, res) => {
               }
             : {};
 
-        const category = req.query.category ? { category: req.query.category } : {};
+        let categoryQuery = {};
+        if (req.query.category) {
+            // Check if it's a valid ObjectId
+            if (mongoose.Types.ObjectId.isValid(req.query.category)) {
+                categoryQuery = { category: req.query.category };
+            } else {
+                // If not ID, search category by name first
+                const Category = require('../models/Category');
+                const categoryDoc = await Category.findOne({ name: req.query.category });
+                if (categoryDoc) {
+                    categoryQuery = { category: categoryDoc._id };
+                } else {
+                     // Category name not found, return empty or all? Returning empty is safer.
+                     // Or ignore the filter? Let's return empty result if filtered by non-existent category name
+                     return res.json([]);
+                }
+            }
+        }
 
-        const products = await Product.find({ ...keyword, ...category }).populate('category');
+        const products = await Product.find({ ...keyword, ...categoryQuery }).populate('category');
         res.json(products);
     } catch (error) {
         res.status(500).json({ message: error.message });

@@ -1,5 +1,6 @@
 'use client';
 import { useCart } from '@/lib/cartContext';
+import { getImageUrl } from '@/lib/utils';
 import Link from 'next/link';
 import { Trash, MessageCircle } from 'lucide-react';
 
@@ -27,7 +28,7 @@ export default function CartPage() {
                             <li key={`${item.product._id}-${idx}`} className="flex py-6">
                                 <div className="flex-shrink-0">
                                     <img
-                                        src={`${process.env.NEXT_PUBLIC_API_URL}${item.product.image}`}
+                                        src={getImageUrl(item.product.image)}
                                         alt={item.product.name}
                                         className="w-24 h-24 rounded-md object-center object-cover sm:w-32 sm:h-32"
                                     />

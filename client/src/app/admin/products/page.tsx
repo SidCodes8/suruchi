@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import api from '@/lib/api';
+import { getImageUrl } from '@/lib/utils';
 import toast from 'react-hot-toast';
 import { Plus, Trash, Edit, X } from 'lucide-react';
 
@@ -144,7 +145,7 @@ export default function ProductsPage() {
                         {products.map((product) => (
                             <tr key={product._id}>
                                 <td className="px-6 py-4 whitespace-nowrap">
-                                    <img src={`${process.env.NEXT_PUBLIC_API_URL}${product.image}`} alt={product.name} className="h-10 w-10 object-cover rounded" />
+                                    <img src={getImageUrl(product.image)} alt={product.name} className="h-10 w-10 object-cover rounded" />
                                 </td>
                                 <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">{product.name}</td>
                                 <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">{product.category?.name}</td>

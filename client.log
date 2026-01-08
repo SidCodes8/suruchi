@@ -19,3 +19,108 @@ https://nextjs.org/telemetry
  ✓ Compiled /custom-order/page in 276ms (706 modules)
  ✓ Compiled in 397ms (323 modules)
  ✓ Compiled in 321ms (309 modules)
+ ✓ Compiled in 6.3s (310 modules)
+ ✓ Compiled in 640ms (325 modules)
+ ✓ Compiled in 332ms (325 modules)
+ ✓ Compiled in 468ms (325 modules)
+ ✓ Compiled in 291ms (325 modules)
+ ✓ Compiled in 221ms (325 modules)
+ ✓ Compiled in 202ms (325 modules)
+ ✓ Compiled /page in 499ms (388 modules)
+ ✓ Compiled /not-found in 432ms (704 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/app/client/.next/server/app'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../../../../.next/server/app/not-found_client-reference-manifest' in /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/app/client/.next/server/app/not-found_client-reference-manifest.js', but to 'Error: Can't resolve '../../../../../../../.next/server/app/not-found_client-reference-manifest' in '/app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../../../../.next/server/app/not-found_client-reference-manifest (expected /app/client/.next/server/app/not-found_client-reference-manifest.js)
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/load-components.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/utils.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-app-loader.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-app-loader.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/webpack.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/webpack.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/plugins/define-env-plugin.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/plugins/define-env-plugin.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/swc/index.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/swc/index.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 2.1s (860 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/app/client/.next/server/app/custom-order/page.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../../../../.next/server/app/custom-order/page' in /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/app/client/.next/server/app/custom-order/page.js', but to 'Error: Can't resolve '../../../../../../../.next/server/app/custom-order/page' in '/app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../../../../.next/server/app/custom-order/page (expected /app/client/.next/server/app/custom-order/page.js)
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/export/worker.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/export/worker.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/worker.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/worker.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/webpack.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/webpack.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/plugins/define-env-plugin.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/plugins/define-env-plugin.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/swc/index.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/swc/index.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-barrel-loader.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-barrel-loader.js
+<w>  at resolve commonjs /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-barrel-loader.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/app/client/.next/server/app/custom-order/page.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../../../../.next/server/app/custom-order/page' in /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/app/client/.next/server/app/custom-order/page.js', but to 'Error: Can't resolve '../../../../../../../.next/server/app/custom-order/page' in '/app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../../../../.next/server/app/custom-order/page (expected /app/client/.next/server/app/custom-order/page.js)
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/load-components.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/utils.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/worker.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/worker.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+ ✓ Compiled /products/page in 390ms (431 modules)
+ ✓ Compiled /custom-order/page in 428ms (437 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/app/client/.next/server/vendor-chunks/goober@2.1.18_csstype@3.2.3.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/goober@2.1.18_csstype@3.2.3' in /app/client/.next/server for build dependencies doesn't lead to expected result '/app/client/.next/server/vendor-chunks/goober@2.1.18_csstype@3.2.3.js', but to 'Error: Can't resolve './vendor-chunks/goober@2.1.18_csstype@3.2.3' in '/app/client/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/goober@2.1.18_csstype@3.2.3 (expected /app/client/.next/server/vendor-chunks/goober@2.1.18_csstype@3.2.3.js)
+<w>  at file dependencies /app/client/.next/server/webpack-runtime.js
+<w>  at file /app/client/.next/server/webpack-runtime.js
+<w>  at file dependencies /app/client/.next/server/app/not-found.js
+<w>  at file /app/client/.next/server/app/not-found.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/export/worker.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/export/worker.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/worker.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/worker.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/react-hot-toast@2.6.0_react-dom@18.3.1_react@18.3.1__react@18.3.1' in /app/client/.next/server for build dependencies doesn't lead to expected result '/app/client/.next/server/vendor-chunks/react-hot-toast@2.6.0_react-dom@18.3.1_react@18.3.1__react@18.3.1.js', but to 'Error: Can't resolve './vendor-chunks/react-hot-toast@2.6.0_react-dom@18.3.1_react@18.3.1__react@18.3.1' in '/app/client/.next/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/react-hot-toast@2.6.0_react-dom@18.3.1_react@18.3.1__react@18.3.1 (expected /app/client/.next/server/vendor-chunks/react-hot-toast@2.6.0_react-dom@18.3.1_react@18.3.1__react@18.3.1.js)
+<w>  at file dependencies /app/client/.next/server/webpack-runtime.js
+<w>  at file /app/client/.next/server/webpack-runtime.js
+<w>  at file dependencies /app/client/.next/server/app/not-found.js
+<w>  at file /app/client/.next/server/app/not-found.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/export/worker.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/export/worker.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/worker.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/worker.js
+<w>  at file dependencies /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /app/client/node_modules/.pnpm/next@14.0.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+[?25h

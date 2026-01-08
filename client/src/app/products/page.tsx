@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import api from '@/lib/api';
+import { getImageUrl } from '@/lib/utils';
 import Link from 'next/link';
 import { MessageCircle } from 'lucide-react';
 import { useSearchParams } from 'next/navigation';
@@ -77,7 +78,7 @@ export default function ProductsPage() {
                         <div key={product._id} className="group bg-white rounded-lg shadow-sm hover:shadow-md transition border border-gray-100 flex flex-col overflow-hidden">
                             <Link href={`/products/${product._id}`} className="relative h-64 overflow-hidden bg-gray-100">
                                 <img
-                                    src={`${process.env.NEXT_PUBLIC_API_URL}${product.image}`}
+                                    src={getImageUrl(product.image)}
                                     alt={product.name}
                                     className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                                 />

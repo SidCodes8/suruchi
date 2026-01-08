@@ -80,3 +80,28 @@ server {
 ## Troubleshooting
 - **Images not loading?** Ensure the `uploads` volume is mounted correctly and the `NEXT_PUBLIC_API_URL` matches the URL where the browser can access the server.
 - **Razorpay error?** Check if the Key ID and Secret are correct and verify the signature logic in `server/routes/orderRoutes.js`.
+
+## Deploying to Netlify (UI Preview Only)
+
+If you want to view the website UI without setting up the backend/Docker, you can deploy the frontend to Netlify with **Mock Mode** enabled.
+
+1.  **Push to GitHub**: Push this repository to your GitHub account.
+2.  **Import to Netlify**:
+    - Go to Netlify and "Import from Git".
+    - Select your repository.
+    - **Base directory**: `client`
+    - **Build command**: `npm run build`
+    - **Publish directory**: `.next`
+    - *Note: The `netlify.toml` file in the root should handle this automatically.*
+3.  **Environment Variables**:
+    - In the Netlify Deploy settings, add the following environment variable:
+      ```
+      NEXT_PUBLIC_USE_MOCK=true
+      ```
+4.  **Deploy**: Click "Deploy Site".
+
+**Note:** In Mock Mode:
+- Data is static (loaded from `client/src/lib/mockData.ts`).
+- Admin login works with any email/password.
+- "Checkout" simulates a successful payment.
+- Images are loaded from Unsplash (external URLs).

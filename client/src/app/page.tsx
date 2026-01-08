@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowRight, Star, Heart, Clock, Truck, ShieldCheck } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import api from '@/lib/api';
+import { getImageUrl } from '@/lib/utils';
 
 export default function Home() {
   const [featuredProducts, setFeaturedProducts] = useState<any[]>([]);
@@ -104,7 +105,7 @@ export default function Home() {
                 <div key={product._id} className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-100 group">
                   <div className="relative h-64 overflow-hidden">
                     <img
-                      src={`${process.env.NEXT_PUBLIC_API_URL}${product.image}`}
+                      src={getImageUrl(product.image)}
                       alt={product.name}
                       className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                     />

@@ -1,0 +1,15 @@
+
+> suruchi-blossoms-client@0.1.0 dev
+> next dev
+
+   ▲ Next.js 14.0.1
+   - Local:        http://localhost:3000
+
+ ✓ Ready in 3.6s
+ ○ Compiling /page ...
+ ✓ Compiled /page in 6.4s (724 modules)
+Using Mock Data
+ ✓ Compiled in 722ms (318 modules)
+ ○ Compiling /products/page ...
+ ✓ Compiled /products/page in 3.9s (700 modules)
+ ✓ Compiled /custom-order/page in 334ms (710 modules)
