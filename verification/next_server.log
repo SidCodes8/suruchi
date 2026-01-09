@@ -1,0 +1,14 @@
+
+> suruchi-blossoms-client@0.1.0 dev /app/client
+> next dev
+
+   ▲ Next.js 14.0.1
+   - Local:        http://localhost:3000
+
+npm warn Unknown env config "verify-deps-before-run". This will stop working in the next major version of npm.
+npm warn Unknown env config "_jsr-registry". This will stop working in the next major version of npm.
+ ✓ Ready in 4.3s
+ ○ Compiling /page ...
+ ✓ Compiled /page in 6.1s (724 modules)
+ ✓ Compiled in 988ms (318 modules)
+[?25h

@@ -35,7 +35,7 @@ export default function RootLayout({
       <body className={`${playfair.variable} ${lato.variable} font-sans flex flex-col min-h-screen`}>
         <CartProvider>
           <Navbar />
-          <div className="flex-grow">
+          <div id="main-content" className="flex-grow">
             {children}
           </div>
           <WhatsAppButton />
