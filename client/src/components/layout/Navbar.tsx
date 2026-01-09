@@ -10,6 +10,12 @@ export default function Navbar() {
 
     return (
         <nav className="bg-white/80 backdrop-blur-md sticky top-0 z-40 border-b border-floral-sage/20">
+            <a
+                href="#main-content"
+                className="absolute -top-96 left-0 z-[100] bg-floral-dark text-white p-3 transition-all focus:top-0"
+            >
+                Skip to content
+            </a>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between h-16">
                     <div className="flex items-center">
@@ -24,7 +30,7 @@ export default function Navbar() {
                         <Link href="/testimonials" className="text-gray-700 hover:text-floral-sage transition font-medium">Testimonials</Link>
                         <Link href="/contact" className="text-gray-700 hover:text-floral-sage transition font-medium">Contact</Link>
 
-                        <Link href="/cart" className="relative text-gray-700 hover:text-floral-sage transition">
+                        <Link href="/cart" aria-label="Shopping Cart" className="relative text-gray-700 hover:text-floral-sage transition">
                             <ShoppingBag size={24} />
                             {cart.length > 0 && (
                                 <span className="absolute -top-2 -right-2 bg-floral-sage text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">
@@ -34,7 +40,7 @@ export default function Navbar() {
                         </Link>
                     </div>
                     <div className="flex items-center md:hidden space-x-4">
-                         <Link href="/cart" className="relative text-gray-700 hover:text-floral-sage transition">
+                         <Link href="/cart" aria-label="Shopping Cart" className="relative text-gray-700 hover:text-floral-sage transition">
                             <ShoppingBag size={24} />
                              {cart.length > 0 && (
                                 <span className="absolute -top-2 -right-2 bg-floral-sage text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">
@@ -42,7 +48,12 @@ export default function Navbar() {
                                 </span>
                             )}
                         </Link>
-                        <button onClick={() => setIsOpen(!isOpen)} className="text-gray-700 hover:text-floral-sage">
+                        <button
+                            onClick={() => setIsOpen(!isOpen)}
+                            className="text-gray-700 hover:text-floral-sage"
+                            aria-label="Toggle mobile menu"
+                            aria-expanded={isOpen}
+                        >
                             {isOpen ? <X size={24} /> : <Menu size={24} />}
                         </button>
                     </div>
